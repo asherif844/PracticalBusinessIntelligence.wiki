@@ -1,4 +1,14 @@
-First Header | Second Header
+CountryRegionCode | PercentBikeRides
 ------------ | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
+AS|
+AU|
+CA|
+DE|
+FM|
+FR|
+GB|
+MH|
+MP|
+PW|
+US|
+VI|
