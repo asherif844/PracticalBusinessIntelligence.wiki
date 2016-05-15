@@ -1,12 +1,12 @@
 SaleType | DiscountCode
 ------------ | -------------
-Price | 0.15
-On Promotion| 0.24
-Magazine Advertisement| 0.4
-Television  Advertisement| 0.46
-Manufacturer| 0.1
-Review| 0.5
-Demo Event| 0.2
-Sponsorship| 0.11
-Quality| 0.3
-Other| 0.13
+Price | 15
+On Promotion| 24
+Magazine Advertisement| 40
+Television  Advertisement| 46
+Manufacturer| 10
+Review| 5
+Demo Event| 20
+Sponsorship| 11
+Quality| 30
+Other| 13
